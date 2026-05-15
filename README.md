@@ -53,7 +53,7 @@ Below are examples of what the script produces. Results are saved in the `result
 
 | Original Image | Detected Text Result |
 | :---: | :---: |
-| ![Original](data/test2.png) | ![Result](results/result_test2.png) |
+| ![Original](data/test2.png) | ![Result](data/result_test2.png) |
 
 ---
 
